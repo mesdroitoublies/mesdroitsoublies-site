@@ -2,4 +2,5 @@ wrangler.jsonc
 .assetsignore
 .git
 .github
+.wrangler
 node_modules
